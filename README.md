@@ -1,8 +1,12 @@
 # task-api
-FastAPI task manager
-# Mentoring week 05
 
-Учебный репозиторий: Git + FastAPI.
+CRUD-сервис для управления задачами. FastAPI + Docker + автодеплой.
 
-**Автор**: Aisa
-**Начало работы**: 2026-11-15
+## Локальный запуск
+
+    conda create -y -n task-api python=3.11
+    conda activate task-api
+    pip install -r requirements.txt
+    uvicorn app.main:app --reload
+
+Документация: http://localhost:8000/docs
